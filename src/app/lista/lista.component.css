@@ -1,0 +1,21 @@
+/* ============================================================
+   lista.component.css - ESTILOS DEL COMPONENTE LISTA
+   ============================================================
+   Ejercicio 5: también usa la variable CSS que define el padre.
+   ============================================================ */
+
+section {
+  margin-top: 20px;
+  padding: 15px;
+  background: var(--color-fondo, #e3f2fd);
+  border-radius: 8px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 4px 0;
+}

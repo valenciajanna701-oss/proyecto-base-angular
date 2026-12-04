@@ -1,0 +1,46 @@
+<!-- ============================================================
+     app.component.html - VISTA DEL COMPONENTE RAÍZ (SOLO HTML)
+     ============================================================
+     Ejercicio 1: la plantilla se separó de la lógica del componente.
+     Ejercicio 5: [style.--color-fondo] crea una variable CSS en <main>
+     que todos los hijos heredan y pueden usar con var(--color-fondo).
+     ============================================================ -->
+<main [style.--color-fondo]="colorFondo">
+  <h1>🌱 Mi primera app Angular</h1>
+
+  <!-- Interpolación: {{ }} muestra el valor de la variable "titulo" -->
+  <p>{{ titulo }}</p>
+
+  <!-- Ejercicio 2: two-way binding: escribir aquí actualiza "titulo" -->
+  <label class="campo">
+    Cambia el título:
+    <input type="text" [(ngModel)]="titulo" />
+  </label>
+
+  <!-- Event binding: (click) llama al método "cambiarTitulo()" cuando se hace clic -->
+  <button (click)="cambiarTitulo()">Cambiar título</button>
+
+  <!-- Ejercicio 4: botón que pone el contador a 0 -->
+  <button (click)="resetear()">Reset contador</button>
+
+  <!-- Ejercicio 5: el padre elige el color y lo comparte como variable CSS -->
+  <label class="campo">
+    Color de fondo de los hijos:
+    <input type="color" [(ngModel)]="colorFondo" />
+  </label>
+
+  <!-- Property binding: [contador] le pasa el valor al componente hijo -->
+  <!-- Event binding: (incrementar) recibe el evento que emite el hijo -->
+  <app-saludo
+    [contador]="contador()"
+    (incrementar)="contadorActualizado($event)">
+  </app-saludo>
+
+  <!-- Ejercicio 3: el padre le pasa un array al componente lista -->
+  <app-lista [elementos]="elementos"></app-lista>
+
+  <!-- Directiva @if: muestra el bloque solo si la condición es verdadera -->
+  @if (contador() >= 3) {
+    <p>🎉 ¡Has hecho clic 3 veces o más!</p>
+  }
+</main>

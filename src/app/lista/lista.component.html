@@ -1,0 +1,19 @@
+<!-- ============================================================
+     lista.component.html - VISTA DEL COMPONENTE LISTA
+     ============================================================
+     Ejercicio 3: @for recorre el array que llega por @Input.
+     "track $index" le dice a Angular cómo identificar cada elemento.
+     ============================================================ -->
+<section>
+  <h2>📋 Lista de conceptos</h2>
+
+  @if (elementos.length === 0) {
+    <p>No hay elementos todavía.</p>
+  } @else {
+    <ul>
+      @for (item of elementos; track $index) {
+        <li>{{ item }}</li>
+      }
+    </ul>
+  }
+</section>

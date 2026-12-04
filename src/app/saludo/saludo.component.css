@@ -1,0 +1,25 @@
+/* ============================================================
+   saludo.component.css - ESTILOS DEL COMPONENTE SALUDO
+   ============================================================
+   Ejercicio 5: el fondo usa la variable CSS --color-fondo que
+   define el componente padre. Si no existe, usa #e3f2fd.
+   ============================================================ */
+
+section {
+  margin-top: 20px;
+  padding: 15px;
+  background: var(--color-fondo, #e3f2fd);
+  border-radius: 8px;
+}
+
+button {
+  padding: 6px 14px;
+  background: #43a047;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+
+button:hover {
+  background: #2e7d32;
+}

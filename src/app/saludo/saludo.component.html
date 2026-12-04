@@ -1,0 +1,14 @@
+<!-- ============================================================
+     saludo.component.html - VISTA DEL COMPONENTE SALUDO
+     ============================================================
+     Ejercicio 1: la plantilla se separó de la lógica del componente.
+     ============================================================ -->
+<section>
+  <h2>👋 Componente Saludo</h2>
+
+  <!-- Recibimos "contador" del padre y lo mostramos -->
+  <p>El contador vale: <strong>{{ contador }}</strong></p>
+
+  <!-- Al hacer clic emitimos un evento al componente padre -->
+  <button (click)="sumar()">+1</button>
+</section>
